@@ -1,0 +1,24 @@
+{
+    "tasks": {
+        "day": "deno run --env-file=.env --allow-read --allow-write=./Days,./README.md --allow-net=adventofcode.com --allow-env=SESSION_COOKIE,AOC_USER_AGENT ./main.ts",
+        "new": "deno run --env-file=.env --allow-read --allow-write=./Days,./README.md --allow-net=adventofcode.com --allow-env=SESSION_COOKIE,AOC_USER_AGENT ./scripts/createDay.ts",
+        "all": "deno task day --all",
+        "test": "deno test --allow-read --allow-write --permit-no-files ./src ./Days",
+        "check": "deno check .",
+        "readme": "deno run --allow-read=./Days,./README.md --allow-write=./README.md ./scripts/updateReadme.ts"
+    },
+    "compilerOptions": {
+        "strict": true,
+        "noImplicitOverride": true,
+        "useUnknownInCatchVariables": true
+    },
+    "fmt": {
+        "indentWidth": 4,
+        "lineWidth": 100,
+        "singleQuote": true,
+        "exclude": ["README.md"]
+    },
+    "exclude": [
+        "Days/**/puzzleInput*.txt"
+    ]
+}
