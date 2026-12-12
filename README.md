@@ -46,7 +46,7 @@ Days/Day01/
 ## Progression & Benchmarks
 
 <!-- AOC:PROGRESS:START -->
-**Progression : 12 / 50 ⭐**
+**Progression : 14 / 50 ⭐**
 
 | Day | Part 1 | Part 2 | Total |
 | :---: | :---: | :---: | :---: |
@@ -56,7 +56,7 @@ Days/Day01/
 | Day 04 | ✅ 4.89 ms | ✅ 2.00 ms | 6.89 ms |
 | Day 05 | ✅ 415.5 µs | ✅ 9.59 ms | 10.01 ms |
 | Day 06 | ✅ 4.75 ms | ✅ 3.56 ms | 8.31 ms |
-| Day 07 | — | — | — |
+| Day 07 | ✅ 1.28 ms | ✅ 5.06 ms | 6.34 ms |
 | Day 08 | — | — | — |
 | Day 09 | — | — | — |
 | Day 10 | — | — | — |
